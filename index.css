@@ -1,0 +1,46 @@
+/* Write your code here. */
+.container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/social-buttons-bg.png');
+  height: 100vh;
+  display: flex; 
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+}
+.body{
+  margin:0;
+}
+.yellow {
+  color: white;
+  background-color: #eab308;
+  border-color:#eab308;
+  border-radius: 9px;
+  margin:5px;
+}
+.white {
+  color: black;
+  background-color: white;
+  border-radius: 9px;
+  margin:5px;
+}
+.blue {
+  color: white;
+  background-color: #1d4ed8;
+  border-radius: 9px;
+  margin:5px;
+}
+.heading {
+  color: #ffffff;
+  font-family: Roboto;
+  
+  
+}
+.textCenter {
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 2 rem;
+  }
+}
